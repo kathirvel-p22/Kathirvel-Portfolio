@@ -56,7 +56,7 @@ export default function Hero() {
     <section id="hero" className="hero-section">
       {/* ── Left: text content ── */}
       <div className="hero-content">
-        <div className="hero-badge">JeduAI Founder &amp; AI Developer &amp; MERN Stack Developer</div>
+        <div className="hero-badge">Full Stack Engineer • AI/ML Specialist • NLP Enthusiast</div>
         <h1 className="hero-title">
           Hey! I'm <span className="name">Kathirvel P</span>
         </h1>
@@ -66,10 +66,11 @@ export default function Hero() {
           <span className="cursor" />
         </div>
         <p className="hero-desc">
-          Kathirvel P is JeduAI Founder, AI Developer, and MERN Stack Developer specializing in cybersecurity, 
-          multilingual AI systems, and innovative mobile applications. Creator of FreshField, LinkOrtex AI, and 
-          secure wallet applications. I build scalable, high-performance solutions using React, Node.js, Python, 
-          Java, and cutting-edge AI technologies that solve real-world problems.
+          Full Stack Software Engineer specializing in AI/ML, NLP, and geospatial analytics. Expert in building 
+          intelligent systems with React.js, Node.js, Python, FastAPI, and Flutter. Proven track record in 
+          architecting scalable cloud platforms, implementing machine learning solutions, and delivering 
+          enterprise-grade applications with 92% accuracy in real-time disaster prediction and 99.7% uptime in 
+          self-healing systems.
         </p>
         <div className="hero-btns">
           <a href="#projects" className="btn-primary">Check portfolio</a>

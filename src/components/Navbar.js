@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import './Navbar.css';
-import resumePDF from '../Kathirvel_P_Resume.pdf';
 
 const links = ['About', 'Skills', 'Projects', 'Blog', 'FAQs', 'Contact'];
+const RESUME_LINK = 'https://drive.google.com/uc?export=download&id=1NYC4p--3NHifnRhrjK8UajrgHyQY2zGY';
 
 export default function Navbar() {
   const [active, setActive] = useState('');
@@ -36,7 +36,7 @@ export default function Navbar() {
           >{l}</a>
         ))}
       </div>
-      <a href={resumePDF} download="Kathirvel_P_Resume.pdf" className="btn-resume">Resume <span>↓</span></a>
+      <a href={RESUME_LINK} target="_blank" rel="noopener noreferrer" className="btn-resume">Resume <span>↓</span></a>
     </nav>
   );
 }
