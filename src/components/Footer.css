@@ -208,6 +208,13 @@ footer {
   display: flex; 
   gap: 2rem;
   flex-wrap: wrap;
+  align-items: center;
+}
+
+.footer-links .separator {
+  color: var(--text2);
+  opacity: 0.5;
+  font-size: 0.9rem;
 }
 
 .footer-links a { 
@@ -268,7 +275,15 @@ footer {
   .footer-links { 
     flex-wrap: wrap; 
     justify-content: center;
-    gap: 1.5rem;
+    gap: 1rem;
+  }
+  
+  .footer-links .separator {
+    display: none;
+  }
+  
+  .footer-links a {
+    font-size: 0.85rem;
   }
 }
 
