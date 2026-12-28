@@ -1,7 +1,7 @@
 # 🎯 Kathirvel P - Complete Google First Page Domination Strategy
 
 ## 🚀 **Goal: When someone searches "Kathirvel P", they should see:**
-1. **Your portfolio** (kathirvel-p.netlify.app) - #1 result
+1. **Your portfolio** (kathirvel-p22.netlify.app) - #1 result
 2. **Your GitHub** (github.com/kathirvel-p22) - #2 result  
 3. **Your LinkedIn** (linkedin.com/in/kathirvel-p-981092330) - #3 result
 4. **Your Blog** (kathirvel-p.blogspot.com) - #4 result
@@ -96,7 +96,7 @@ Create file: `README.md`
 ![Kathirvel's GitHub stats](https://github-readme-stats.vercel.app/api?username=kathirvel-p22&show_icons=true&theme=radical)
 
 ### 🌐 Connect:
-- 🌍 **Portfolio:** [kathirvel-p.netlify.app](https://kathirvel-p.netlify.app)
+- 🌍 **Portfolio:** [kathirvel-p22.netlify.app](https://kathirvel-p22.netlify.app)
 - 💼 **LinkedIn:** [kathirvel-p](https://linkedin.com/in/kathirvel-p-981092330)  
 - 📝 **Blog:** [kathirvel-p.blogspot.com](https://kathirvel-p.blogspot.com)
 ```

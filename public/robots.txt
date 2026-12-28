@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://kathirvel-p.netlify.app/sitemap.xml
+Sitemap: https://kathirvel-p22.netlify.app/sitemap.xml

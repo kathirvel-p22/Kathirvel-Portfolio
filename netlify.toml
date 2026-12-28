@@ -3,8 +3,8 @@
   command = "npm run build"
 
 [[redirects]]
-  from = "http://kathirvel-p.netlify.app/*"
-  to = "https://kathirvel-p.netlify.app/:splat"
+  from = "http://kathirvel-p22.netlify.app/*"
+  to = "https://kathirvel-p22.netlify.app/:splat"
   status = 301
   force = true
 

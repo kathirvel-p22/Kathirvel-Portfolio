@@ -1,6 +1,6 @@
 # 🚀 Kathirvel P - JeduAI Founder | AI Developer & MERN Stack Developer Portfolio
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/your-badge-id/deploy-status)](https://kathirvel-p.netlify.app)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/your-badge-id/deploy-status)](https://kathirvel-p22.netlify.app)
 [![React](https://img.shields.io/badge/React-18.2.0-blue.svg)](https://reactjs.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -8,7 +8,7 @@
 > **JeduAI Founder, AI Developer & MERN Stack Developer** specializing in cybersecurity, multilingual AI systems, and mobile applications. Building scalable, high-performance applications with React, Node.js, Python, and Java.
 
 ## 🌟 Live Portfolio
-**[🔗 Visit Portfolio](https://kathirvel-p.netlify.app)**
+**[🔗 Visit Portfolio](https://kathirvel-p22.netlify.app)**
 
 ---
 
@@ -132,7 +132,7 @@ I'm **Kathirvel P**, an AI and MERN Stack developer passionate about creating in
 
 ## 🌐 Connect with Kathirvel P
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://kathirvel-p.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://kathirvel-p22.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kathirvel-p-981092330/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kathirvel-p22)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kathirvelp.dev@gmail.com)
@@ -221,7 +221,7 @@ If you like this project, please consider giving it a ⭐ on GitHub!
 
 <div align="center">
 
-**Built with ❤️ by [Kathirvel P](https://kathirvel-p.netlify.app)**
+**Built with ❤️ by [Kathirvel P](https://kathirvel-p22.netlify.app)**
 
 *AI Developer • MERN Stack Developer • Researcher • JeduAI Founder*
 

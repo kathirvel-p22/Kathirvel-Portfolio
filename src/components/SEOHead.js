@@ -6,12 +6,12 @@ export default function SEOHead() {
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://kathirvel-p.netlify.app/#person",
+        "@id": "https://kathirvel-p22.netlify.app/#person",
         "name": "Kathirvel P",
-        "url": "https://kathirvel-p.netlify.app",
+        "url": "https://kathirvel-p22.netlify.app",
         "image": {
           "@type": "ImageObject",
-          "url": "https://kathirvel-p.netlify.app/hero-preview.webp",
+          "url": "https://kathirvel-p22.netlify.app/hero-preview.webp",
           "width": 420,
           "height": 420
         },
@@ -58,8 +58,8 @@ export default function SEOHead() {
       },
       {
         "@type": "WebSite",
-        "@id": "https://kathirvel-p.netlify.app/#website",
-        "url": "https://kathirvel-p.netlify.app",
+        "@id": "https://kathirvel-p22.netlify.app/#website",
+        "url": "https://kathirvel-p22.netlify.app",
         "name": "Kathirvel P - JeduAI Founder | AI Developer & MERN Stack Developer",
         "description": "Portfolio of Kathirvel P, JeduAI Founder, AI Developer, and MERN Stack Developer specializing in cybersecurity, multilingual AI systems, FreshField, LinkOrtex AI, and mobile applications",
         "publisher": {
@@ -67,20 +67,20 @@ export default function SEOHead() {
         },
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://kathirvel-p.netlify.app/?s={search_term_string}",
+          "target": "https://kathirvel-p22.netlify.app/?s={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       },
       {
         "@type": "WebPage",
-        "@id": "https://kathirvel-p.netlify.app/#webpage",
-        "url": "https://kathirvel-p.netlify.app",
+        "@id": "https://kathirvel-p22.netlify.app/#webpage",
+        "url": "https://kathirvel-p22.netlify.app",
         "name": "Kathirvel P | JeduAI Founder | AI Developer | MERN Stack Developer",
         "isPartOf": {
-          "@id": "https://kathirvel-p.netlify.app/#website"
+          "@id": "https://kathirvel-p22.netlify.app/#website"
         },
         "about": {
-          "@id": "https://kathirvel-p.netlify.app/#person"
+          "@id": "https://kathirvel-p22.netlify.app/#person"
         },
         "description": "Kathirvel P is JeduAI Founder, AI Developer, and MERN Stack Developer specializing in cybersecurity, FreshField, LinkOrtex AI, secure wallet applications, multilingual AI systems, and innovative solutions. Building scalable, high-performance applications with React, Node.js, Python, and Java."
       }
