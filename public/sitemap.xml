@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kathirvel-p.netlify.app/</loc>
-    <lastmod>2026-06-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://kathirvel-p.netlify.app/hero-preview.webp</image:loc>
-      <image:title>Kathirvel P - JeduAI Founder, AI Developer</image:title>
-      <image:caption>Kathirvel P, JeduAI Founder and AI Developer specializing in MERN Stack development</image:caption>
+      <image:title>Kathirvel P - JeduAI Founder, AI Developer, MERN Stack Developer</image:title>
+      <image:caption>Kathirvel P, JeduAI Founder and AI Developer specializing in cybersecurity, FreshField, LinkOrtex AI, and secure wallet applications</image:caption>
     </image:image>
   </url>
 </urlset>
