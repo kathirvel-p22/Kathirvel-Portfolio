@@ -1,9 +1,8 @@
-# Redirect all traffic to HTTPS and remove trailing slashes
+# Force HTTPS
 http://kathirvel-p.netlify.app/* https://kathirvel-p.netlify.app/:splat 301!
-https://kathirvel-p.netlify.app/* https://kathirvel-p.netlify.app/:splat 301!
 
-# Handle trailing slash redirects
-/*/ /:splat 301
+# Remove trailing slashes (except root)
+/*/  /:splat  301
 
-# Default handling
-/* /index.html 200
+# SPA fallback - serve index.html for all routes
+/*  /index.html  200
